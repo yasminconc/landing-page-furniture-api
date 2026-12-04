@@ -1,0 +1,34 @@
+{
+  "categories": [
+    {"slug":"bedroom","label":"Quarto"},
+    {"slug":"lounge","label":"Lounge"},
+    {"slug":"dining","label":"Sala de jantar"},
+    {"slug":"office","label":"Escritório"}
+  ],
+  "projects": {
+    "bedroom": [
+      {"title":"MASTER SUITE CANOPY","subtitle":"MINIMALIST HERITAGE BEDROOM","file":"quarto1.jpeg","detailFocus":"center 75%","wood":"Carvalho Americano Maciço","finish":"Verniz Fosco Acetinado","expectation":"Cliente desejava cama com cabeceira flutuante e iluminação indireta integrada.","highlight":"Encaixes de marcenaria artesanal sem fixações aparentes.","client":"Marina & Lucas — São Paulo, SP"},
+      {"title":"NORDIC OAK WARDROBE","subtitle":"INTEGRATED CLOSET SYSTEM","file":"quarto2.jpeg","detailFocus":"right 60%","wood":"Freijó Natural & Palhinha","finish":"Óleo Vegetal Natural","expectation":"Otimização máxima de espaço vertical mantendo leveza visual no quarto.","highlight":"Portas usinadas com treliça ventilada manualmente.","client":"Renata Castro — Curitiba, PR"},
+      {"title":"JAPANDI BED PLATFORM","subtitle":"LOW PROFILE SLEEP SYSTEM","file":"quarto3.jpeg","detailFocus":"center 60%","wood":"Tauari Claro","finish":"Seladora Fosca Touch","expectation":"Design rebaixado minimalista com mesinhas laterais integradas em balanço.","highlight":"Cantos curvos usinados em CNC de alta precisão.","client":"Guilherme Dias — Rio de Janeiro, RJ"},
+      {"title":"HERITAGE SUITE DRESSER","subtitle":"CUSTOM STORAGE UNIT","file":"kitchen.jpg","detailFocus":"center center","wood":"Nogueira Maciça","finish":"Cera de Abelha & Verniz PU","expectation":"Pôde integrar nichos para organização de jóias e espelho escamoteável.","highlight":"Gavetas com corrediças ocultas e amortecimento soft-close.","client":"Família Silveira — Belo Horizonte, MG"}
+    ],
+    "lounge": [
+      {"title":"MID-CENTURY CREDENZA","subtitle":"ACOUSTIC & MEDIA LOUNGE","file":"lounge1.jpeg","detailFocus":"left 60%","wood":"Nogueira Escura Selecionada","finish":"Verniz Poliuretano Acetinado","expectation":"Acomodar equipamentos de áudio vintage preservando ventilação posterior.","highlight":"Portas de correr com ripado contínuo e veio alinhado.","client":"André Martins — Florianópolis, SC"},
+      {"title":"CONVERSATION MODULAR SOFA","subtitle":"ORGANIC WOODEN BASE","file":"lounge2.jpeg","detailFocus":"center 80%","wood":"Cumaru Extra & Couro Natural","finish":"Acabamento Mineral Mate","expectation":"Estrutura robusta com bandejas laterais embutidas de apoio para copos e livros.","highlight":"Base chanfrada em ângulo de 45°.","client":"Camila & Fernando — Porto Alegre, RS"},
+      {"title":"SCULPTURAL COFFEE TABLE","subtitle":"CENTRAL ACCENT PIECE","file":"cozinha1.jpeg","detailFocus":"center 50%","wood":"Peroba Rosa de Demolição","finish":"Tratamento Hidrorrepelente","expectation":"Mesa de centro com aspecto rústico nobre para contrastar com ambiente clean.","highlight":"Bordas naturais mantidas com preenchimento em resina fosca.","client":"Patrícia Prado — São Paulo, SP"},
+      {"title":"ARCHITECTURAL WALL SHELVING","subtitle":"FLOOR TO CEILING SYSTEM","file":"sala2.jpeg","detailFocus":"center 40%","wood":"Carvalho Europeu","finish":"Pátina Suave Clareada","expectation":"Estante de 3.2m de altura para livros de arte e iluminação LED oculta.","highlight":"Prateleiras com alma de aço estrutural para vão livre sem flecha.","client":"Roberto Vasconcelos — Brasília, DF"}
+    ],
+    "dining": [
+      {"title":"MONOLITH DINING TABLE","subtitle":"CENTRAL GATHERING PIECE","file":"sala3.jpeg","detailFocus":"center 65%","wood":"Angelim Pedra Maciço","finish":"Óleo Monocoat Resistente","expectation":"Mesa de jantar de 3m para 10 pessoas com tampo inteiriço chanfrado.","highlight":"Pés em cavalete piramidal com travamento tradicional de respiga.","client":"Luciana Mello — Campinas, SP"},
+      {"title":"LINEAR BUFFET & BAR","subtitle":"WALL-MOUNTED SIDEBOARD","file":"sala4.jpeg","detailFocus":"left 70%","wood":"Nogueira & Mármore Paraná","finish":"Verniz Ultramate","expectation":"Aparador suspenso com nicho de pedra para bar e preparo de bebidas.","highlight":"Iluminação difusa interna ativada por sensor de presença.","client":"Henrique Barreto — Salvador, BA"},
+      {"title":"CURVED DINING CHAIRS SET","subtitle":"ERGONOMIC WOODWORK","file":"sala5.jpeg","detailFocus":"center 75%","wood":"Tauari Vaporizado Curvado","finish":"Toque Sedoso Acetinado","expectation":"Cadeiras leves, empilháveis e confortáveis para longas reuniões de jantar.","highlight":"Encosto moldado por termoformagem em prensa hidráulica.","client":"Clara Meirelles — Rio de Janeiro, RJ"},
+      {"title":"CHEF CELLAR & CABINET","subtitle":"TEMPERATURE CONTROLLED UNIT","file":"living-room1.jpeg","detailFocus":"center center","wood":"Cedro Rosa Aromático","finish":"Selador Ecológico","expectation":"Adega climatizada embutida em armário com fechamento hermético de vidro duplo.","highlight":"Prateleiras deslizantes para garrafas com inclinação de 15°.","client":"Marcelo Rezende — Santos, SP"}
+    ],
+    "office": [
+      {"title":"EXECUTIVE CANTILEVER DESK","subtitle":"ERGONOMIC HOME WORKSPACE","file":"escritorio4.jpeg","detailFocus":"center 70%","wood":"Nogueira Maciça & Couro Soleta","finish":"Acabamento PU Anti-risco","expectation":"Mesa limpa com canaleta oculta de fiação, tomadas embutidas e gaveteiro invisível.","highlight":"Estrutura em balanço sustentada por coluna lateral reforçada.","client":"Diego Albuquerque — Vitória, ES"},
+      {"title":"LIBRARY STORAGE & ARCHIVE","subtitle":"MODULAR WALL ARCHIVE","file":"escritorio5.jpeg","detailFocus":"center 50%","wood":"Carvalho Americano","finish":"Verniz Fosco Microtexturizado","expectation":"Nichos dimensionados para pasta suspensa e livros pesados de advocacia.","highlight":"Trilhos deslizantes com roldanas de rolamento silencioso.","client":"Escritório Fontes & Associados — SP"},
+      {"title":"FLOATING CREDENZA & DISPLAY","subtitle":"MINIMAL WALL DISPLAY","file":"escritorio6.jpeg","detailFocus":"left 60%","wood":"Freijó Maciço e Vidro Canelado","finish":"Óleo Natural Mate","expectation":"Móvel de apoio para troféus e cafeteira com visual leve.","highlight":"Portas em vidro canelado com perfil de madeira ultrafino de 15mm.","client":"Bárbara Fontana — Goiânia, GO"},
+      {"title":"MEETING & CONFERENCE DESK","subtitle":"TEAM COLLABORATIVE TABLE","file":"living-room2.jpeg","detailFocus":"center center","wood":"Pau-Ferro Natural","finish":"Verniz de Alta Resistência","expectation":"Mesa de conferência para 8 pessoas com conectividade integrada de áudio/vídeo.","highlight":"Caixas de conectividade ocultas em tampa basculante de madeira.","client":"Studio Co-working — São Paulo, SP"}
+    ]
+  }
+}
