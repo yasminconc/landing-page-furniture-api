@@ -3,3 +3,9 @@ dist
 .env
 /src/generated/prisma
 src/generated
+.agents/skills
+.claude/skills
+.windsurf/skills
+skills-lock.json
+.gitignore
+uploads
