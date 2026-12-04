@@ -1,0 +1,87 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Category {
+  id       String    @id @default(cuid())
+  slug     String    @unique            // bedroom, lounge, dining, office
+  label    String
+  order    Int       @default(0)
+  projects Project[]
+}
+
+model Image {
+  id          String   @id @default(cuid())
+  baseKey     String   @unique          // pasta no bucket, ex.: images/2026/12/ab12cd
+  altText     String
+  width       Int
+  height      Int
+  blurDataUrl String?                   // miniatura minúscula para placeholder
+  createdAt   DateTime @default(now())
+
+  projects         Project[]
+  featuredItems    FeaturedItem[]
+  testimonialsMain Testimonial[] @relation("TestimonialMain")
+  testimonialsSec  Testimonial[] @relation("TestimonialSecondary")
+}
+
+model Project {
+  id          String   @id @default(cuid())
+  title       String
+  subtitle    String?
+  expectation String
+  wood        String
+  finish      String
+  highlight   String?
+  client      String?
+  detailFocus String   @default("center center") // object-position do recorte
+  order       Int      @default(0)
+  published   Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  categoryId  String
+  category    Category @relation(fields: [categoryId], references: [id])
+  imageId     String
+  image       Image    @relation(fields: [imageId], references: [id])
+
+  @@index([categoryId, order])
+}
+
+model Testimonial {
+  id        String  @id @default(cuid())
+  author    String
+  text      String
+  secFocus  String  @default("center center")
+  order     Int     @default(0)
+  published Boolean @default(true)
+
+  mainImageId String
+  mainImage   Image  @relation("TestimonialMain", fields: [mainImageId], references: [id])
+  secImageId  String
+  secImage    Image  @relation("TestimonialSecondary", fields: [secImageId], references: [id])
+}
+
+// Mosaico "Melhores produtos" da Home
+model FeaturedItem {
+  id      String @id @default(cuid())
+  order   Int    @unique
+  imageId String
+  image   Image  @relation(fields: [imageId], references: [id])
+}
+
+model AdminUser {
+  id           String @id @default(cuid())
+  email        String @unique
+  passwordHash String
+}

@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:17
+    container_name: marcenaria-db
+    environment:
+      POSTGRES_USER: marcenaria
+      POSTGRES_PASSWORD: marcenaria
+      POSTGRES_DB: marcenaria
+    ports:
+      - "5432:5432"
+    volumes:
+      - marcenaria-data:/var/lib/postgresql/data
+
+volumes:
+  marcenaria-data:
