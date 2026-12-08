@@ -8,6 +8,10 @@ const envSchema = z.object({
   DATABASE_URL: z.string().min(1),
   UPLOADS_DIR: z.string().default('uploads'),
   PUBLIC_FILES_URL: z.string().default('http://localhost:3333/files'),
+  JWT_SECRET: z.string().min(32),
+  JWT_EXPIRES_IN_SECONDS: z.coerce.number().default(3600),
+  ADMIN_EMAIL: z.email().optional(),
+  ADMIN_PASSWORD: z.string().min(10).optional(),
 })
 
 const parsed = envSchema.safeParse(process.env)
